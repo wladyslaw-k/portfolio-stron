@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2efe7">
+  <meta name="description" content="Nurt — kawa, która daje chwilę oddechu. Kameralna kawiarnia specialty na krakowskim Kazimierzu.">
+  <title>Nurt — kawa i chwila oddechu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="announcement"><span>Kazimierz, Plac Nowy 8</span><span class="announcement-dot">·</span><span>Otwieramy codziennie o 8:00</span></div>
+  <header class="header" id="top">
+    <a class="wordmark" href="#top" aria-label="Nurt — strona główna">nurt<span>®</span></a>
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav" aria-label="Nawigacja główna">
+      <a href="#historia">O nas</a><a href="#menu">Menu</a><a href="#kontakt">Adres i godziny</a>
+      <a class="nav-cta" href="#kontakt">Jak trafić <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1742100457781-9d89608efa4a?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Wnętrze kawiarni i barista przy pracy">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow light"><span class="live-dot"></span> KRAKÓW · KAZIMIERZ</p>
+        <h1>Dzień dobry.<br><em>Kawa już jest.</em></h1>
+        <p class="hero-intro">Mała kawiarnia na Kazimierzu. Wpadnij, kiedy będziesz w okolicy.</p>
+        <a class="round-link" href="#menu" aria-label="Zobacz menu"><span>ZOBACZ MENU</span><b>↓</b></a>
+      </div>
+      <div class="hero-note"><span>PLAC NOWY 8</span><span class="note-rule"></span><span>KRAKÓW, KAZIMIERZ</span></div>
+      <div class="hero-index">01 <span>/</span> 03</div>
+    </section>
+
+    <div class="ticker" aria-label="Świeżo palona kawa, codziennie na miejscu">
+      <div class="ticker-track"><span>ESPRESSO</span><b>✳</b><span>PRZELEW</span><b>✳</b><span>COŚ SŁODKIEGO</span><b>✳</b><span>ESPRESSO</span><b>✳</b><span>PRZELEW</span><b>✳</b><span>COŚ SŁODKIEGO</span><b>✳</b></div>
+    </div>
+
+    <section class="intro section-pad" id="historia">
+      <div class="intro-label"><span class="eyebrow">KILKA SŁÓW O NAS</span><span class="sun-mark">✳</span></div>
+      <div class="intro-body">
+        <h2>Po prostu<br><em>dobra kawa.</em></h2>
+        <div class="intro-bottom"><p>Jesteśmy małą kawiarnią przy Placu Nowym. Rano pachnie tu świeżym pieczywem, a za barem leci espresso albo przelew — zależnie na co masz ochotę. Wpadaj po drodze lub usiądź na chwilę. Z psem też można.</p><a class="text-link" href="#kontakt">Sprawdź, kiedy jesteśmy <span>↗</span></a></div>
+      </div>
+      <div class="intro-stamp" aria-hidden="true">DOBRZE<br>BYĆ<br>TU <span>✳</span></div>
+    </section>
+
+    <section class="photo-break">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1800&q=85" alt="Świeżo parzona kawa i ziarna na barze" loading="lazy">
+      <div class="photo-caption"><span>NASZ ADRES: PLAC NOWY 8</span><span>WEJŚCIE OD STRONY PLACU</span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">KARTA</p><h2>Co podać?<span>.</span></h2></div><p class="heading-note">To tylko kilka propozycji.<br>Zapytaj, co mamy dziś.</p></div>
+      <div class="menu-grid">
+        <article class="menu-card"><div class="menu-image image-one"><span class="card-number">01</span><span class="card-tag">ESPRESSO</span></div><div class="menu-info"><div><h3>Espresso</h3><p>Podwójne · ziarno zmienia się sezonowo</p></div><span class="price">10 zł</span></div></article>
+        <article class="menu-card"><div class="menu-image image-two"><span class="card-number">02</span><span class="card-tag">NA MLEKU</span></div><div class="menu-info"><div><h3>Latte</h3><p>Na krowim albo owsianym</p></div><span class="price">17 zł</span></div></article>
+        <article class="menu-card"><div class="menu-image image-three"><span class="card-number">03</span><span class="card-tag">DO KAWY</span></div><div class="menu-info"><div><h3>Ciasto z witryny</h3><p>Zapytaj, co upiekliśmy dzisiaj</p></div><span class="price">od 13 zł</span></div></article>
+      </div>
+      <p class="menu-footnote">Mamy też przelew i kawę bezkofeinową. Mleko owsiane +2 zł.</p>
+    </section>
+
+    <section class="visit section-pad" id="kontakt">
+      <div class="visit-left"><p class="eyebrow">ADRES I GODZINY</p><h2>Wpadnij,<br><em>jesteśmy tu.</em></h2><p class="visit-copy">Plac Nowy łatwo znaleźć. Nas też — jesteśmy na parterze, wejście od strony placu.</p><a class="button-link" href="https://maps.google.com/?q=Plac+Nowy+8+Krakow" target="_blank" rel="noreferrer">Otwórz mapę <span>↗</span></a></div>
+      <div class="visit-right"><div class="visit-card"><div class="visit-top"><span>NURT · KRAKÓW</span><span>✳</span></div><div class="address">Plac Nowy 8<br>31-056 Kraków</div><div class="visit-divider"></div><div class="hours"><div><span>PON – PT</span><b>8:00 — 18:00</b></div><div><span>SOB – ND</span><b>9:00 — 17:00</b></div></div><div class="visit-bottom">Pytania? Najłatwiej złapać nas na miejscu.</div></div><div class="leaf-shape"></div></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="wordmark footer-mark" href="#top">nurt<span>®</span></a><span>Kawa na Kazimierzu.</span><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><span class="copyright">© NURT</span></footer>
+</body>
+</html>
