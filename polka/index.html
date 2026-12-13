@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ed">
+  <meta name="description" content="Półka Studio — małe serie ręcznie robionej ceramiki do codziennego użytku.">
+  <title>Półka Studio — ceramika do codziennego użytku</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="storefront.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="topline"><span>Robimy małe serie w naszej pracowni</span><span class="topline-right">Dostawa gratis od 250 zł <span>✳</span></span></div>
+  <header class="header">
+    <button class="mobile-menu" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Menu główne"><a href="#produkty">Sklep</a><a href="#historia">O pracowni</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="brand" href="#top" aria-label="Półka Studio — strona główna">półka<span>studio ceramiki</span></a>
+    <button class="cart-trigger" aria-label="Otwórz koszyk"><span>Koszyk</span><span class="cart-count">0</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l2 11h10l2-8H7M10 20a1 1 0 1 0 0 .01M17 20a1 1 0 1 0 0 .01"/></svg></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1729189566211-252094749db5?auto=format&amp;fit=crop&amp;w=2200&amp;q=85" alt="Ceramiczka pracuje nad naczyniem w pracowni" fetchpriority="high">
+      <div class="hero-overlay"></div>
+      <div class="hero-copy"><span class="eyebrow">PÓŁKA STUDIO / CERAMIKA CODZIENNA</span><h1>Do używania.<br>Nie do gabloty.</h1><p>Kubki, miski i wazony z naszej pracowni. Robimy je ręcznie, więc nie ma dwóch identycznych.</p><a class="hero-button" href="#produkty">Przejdź do produktów <span>↓</span></a></div>
+      <div class="hero-caption"><span>MAŁA PRACOWNIA CERAMICZNA</span><span>RĘCZNIE FORMOWANE · POD KRAKOWEM</span></div>
+    </section>
+
+    <section class="intro-strip" id="historia"><p>Glina, szkliwo, piec. Reszta to próby, które czasem zaskakują.</p><span>MAŁE SERIE · RĘCZNE WYKOŃCZENIE</span></section>
+
+    <section class="shop-section" id="produkty">
+      <div class="shop-heading"><div><span class="eyebrow">ZOBACZ, CO JEST DOSTĘPNE</span><h2>Na półce<span>.</span></h2></div><p>Robimy krótkie serie i dokładamy nowe sztuki, kiedy są gotowe. Kolor szkliwa może się lekko różnić między naczyniami.</p></div>
+      <div class="shop-tools"><div class="filters" role="group" aria-label="Filtruj produkty"><button class="filter active" data-filter="all">Wszystko <span>06</span></button><button class="filter" data-filter="kubki">Kubki <span>02</span></button><button class="filter" data-filter="miski">Miski i talerze <span>02</span></button><button class="filter" data-filter="wazony">Wazony <span>02</span></button></div><span class="product-total">6 produktów</span></div>
+      <div class="product-grid">
+        <article class="product" data-category="kubki" data-id="kubek-pasek" data-name="Kubek Pasek" data-price="96" data-image="https://images.unsplash.com/photo-1536936812504-0e77dc3f0b40?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-mug" aria-hidden="true"><span class="product-label">NA CO DZIEŃ</span></div><button class="quick-add" aria-label="Dodaj Kubek Pasek do koszyka">+</button><div class="product-details"><div><h3>Kubek Pasek</h3><p>Piaskowy · 300 ml</p></div><span class="product-price">96 zł</span></div></article>
+        <article class="product" data-category="wazony" data-id="wazon-niski" data-name="Wazon Niski" data-price="148" data-image="https://images.unsplash.com/photo-1795016479665-fd30c2f11e16?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-vase" aria-hidden="true"><span class="product-label">MAŁA SERIA</span></div><button class="quick-add" aria-label="Dodaj Wazon Niski do koszyka">+</button><div class="product-details"><div><h3>Wazon Niski</h3><p>Kremowy · 18 cm</p></div><span class="product-price">148 zł</span></div></article>
+        <article class="product" data-category="miski" data-id="miska-poranna" data-name="Miska Poranna" data-price="112" data-image="https://images.unsplash.com/photo-1772453609632-2f4aa857f56e?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-bowl" aria-hidden="true"><span class="product-label">RĘCZNE SZKLIWO</span></div><button class="quick-add" aria-label="Dodaj Miskę Poranną do koszyka">+</button><div class="product-details"><div><h3>Miska Poranna</h3><p>Jasna glina · 600 ml</p></div><span class="product-price">112 zł</span></div></article>
+        <article class="product" data-category="miski" data-id="talerz-duzy" data-name="Talerz Duży" data-price="128" data-image="https://images.unsplash.com/photo-1793167396164-131d0810db38?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-plate" aria-hidden="true"><span class="product-label">DO KOMPLETU</span></div><button class="quick-add" aria-label="Dodaj Talerz Duży do koszyka">+</button><div class="product-details"><div><h3>Talerz Duży</h3><p>Piaskowy · 25 cm</p></div><span class="product-price">128 zł</span></div></article>
+        <article class="product" data-category="kubki" data-id="filizanka-mala" data-name="Filiżanka Mała" data-price="82" data-image="https://images.unsplash.com/photo-1536936812504-0e77dc3f0b40?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-cup" aria-hidden="true"><span class="product-label">NA MAŁĄ KAWĘ</span></div><button class="quick-add" aria-label="Dodaj Filiżankę Małą do koszyka">+</button><div class="product-details"><div><h3>Filiżanka Mała</h3><p>Kremowa · 180 ml</p></div><span class="product-price">82 zł</span></div></article>
+        <article class="product" data-category="wazony" data-id="wazon-z-paskiem" data-name="Wazon z Paskiem" data-price="176" data-image="https://images.unsplash.com/photo-1795016479665-fd30c2f11e16?auto=format&fit=crop&w=700&q=80"><div class="product-photo photo-tall-vase" aria-hidden="true"><span class="product-label">JEDEN Z 12</span></div><button class="quick-add" aria-label="Dodaj Wazon z Paskiem do koszyka">+</button><div class="product-details"><div><h3>Wazon z Paskiem</h3><p>Naturalna glina · 24 cm</p></div><span class="product-price">176 zł</span></div></article>
+      </div>
+      <p class="shop-note">Szukasz czegoś konkretnego? <a href="#kontakt">Napisz do nas.</a></p>
+    </section>
+
+    <section class="maker-note"><div class="maker-photo"><img src="https://images.unsplash.com/photo-1528466829416-7c2576152a09?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Ceramiczka ogląda naczynie podczas pracy" loading="lazy"></div><div class="maker-copy"><span class="eyebrow">KTO TO ROBI?</span><h2>Każdy kubek<br>przechodzi przez<br>nasze ręce.</h2><p>Pracujemy w małej pracowni pod Krakowem. Formujemy, szkliwimy i wypalamy sami, w swoim tempie. Czasem coś wyjdzie trochę inaczej niż planowaliśmy — i zostaje w kolekcji.</p><a href="#kontakt" class="text-link">Napisz do pracowni <span>↗</span></a></div></section>
+
+    <section class="newsletter" id="kontakt"><div><span class="eyebrow">NOWA CERAMIKA</span><h2>Daj znać, kiedy ruszy kolejna seria.</h2><p>Jedna wiadomość, kiedy pojawią się nowe rzeczy. Wypisać możesz się w każdej chwili.</p></div><form class="newsletter-form"><label class="visually-hidden" for="email">Twój adres e-mail</label><input id="email" type="email" placeholder="Twój adres e-mail" required><button type="submit" aria-label="Zapisz się do listy">Powiadom mnie <span>↗</span></button></form></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#top">półka<span>studio ceramiki</span></a><p>Małe serie, robione u siebie.</p><div class="footer-links"><a href="#historia">O pracowni</a><a href="#kontakt">Napisz do nas</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div><span class="copyright">© PÓŁKA STUDIO · PROJEKT KONCEPCYJNY</span></footer>
+
+  <div class="scrim" hidden></div>
+  <aside class="cart-drawer" aria-label="Koszyk" aria-hidden="true"><div class="drawer-head"><div><span class="eyebrow">TWOJE ZAMÓWIENIE</span><h2>Koszyk <span class="drawer-count">(0)</span></h2></div><button class="close-cart" aria-label="Zamknij koszyk">×</button></div><div class="shipping-message">Do darmowej dostawy brakuje <strong>250 zł</strong>.</div><div class="cart-items"></div><div class="empty-cart"><span class="empty-icon">○</span><p>Koszyk jest pusty.<br>Może coś Ci wpadło w oko?</p><button class="continue-shopping">Wróć do sklepu <span>↗</span></button></div><div class="cart-footer" hidden><div class="subtotal"><span>Razem</span><strong>0 zł</strong></div><p>Dostawa policzy się przy składaniu zamówienia.</p><button class="checkout-button">Przejdź do zamówienia <span>→</span></button><button class="continue-shopping">Wróć do sklepu</button></div></aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
